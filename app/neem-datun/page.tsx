@@ -3,11 +3,14 @@ import Image from "next/image";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Neem Datun – Natural Neem Toothbrush | Buy Fresh Neem Sticks Online India",
+  title: "Neem Datun – Natural Neem Chewing Stick | Buy Fresh Neem Datun Online India",
   description:
-    "Buy 100% fresh, organic Neem Datun (chew sticks) online in India. Chemical-free Ayurvedic toothbrush alternative from Bhavnagar Gujarat. Whiten teeth, strengthen gums naturally. Fast delivery.",
+    "Buy 100% fresh organic Neem Datun – the original Ayurvedic chewing stick. Anti-bacterial, anti-carcinogenic, antiviral neem chewing sticks from Bhavnagar Gujarat. Suitable for bleeding gums, sensitive teeth, plaque prevention. Fast delivery.",
   keywords: [
     "neem datun",
+    "neem chewing stick",
+    "datun chewing stick",
+    "neem chewing stick india",
     "natural neem datun online india",
     "fresh neem sticks for teeth",
     "buy neem datun online",
@@ -15,6 +18,7 @@ export const metadata: Metadata = {
     "neem toothbrush india",
     "ayurvedic toothbrush alternative india",
     "neem ki datan",
+    "neem ni datan",
     "neem datun bhavnagar",
     "neem chew sticks",
     "natural teeth whitening",
@@ -22,6 +26,17 @@ export const metadata: Metadata = {
     "herbal dental care",
     "neem datun price",
     "neem datun benefits",
+    "anti-carcinogenic datun",
+    "antiviral datun india",
+    "antioxidant datun",
+    "antiseptic datun",
+    "antimicrobial datun",
+    "plaque prevention neem",
+    "plaque formation datun",
+    "bleeding gums datun",
+    "sensitive teeth datun",
+    "babool datun india",
+    "giloy datun india",
   ],
   alternates: { canonical: "https://datanvala.com/neem-datun" },
   openGraph: {
@@ -42,9 +57,16 @@ const productSchema = {
   brand: { "@type": "Brand", name: "Datanvala" },
   category: "Natural Oral Care",
   keywords:
-    "neem datun, natural neem datun online india, fresh neem sticks, neem toothbrush, ayurvedic oral care, chemical free",
+    "neem datun, neem chewing stick, datun chewing stick, natural neem datun online india, fresh neem sticks, neem toothbrush, ayurvedic oral care, chemical free, anti-carcinogenic, antiviral, antioxidant, plaque prevention",
   image: "https://datanvala.com/premium_neem.png",
   sku: "DNV-NEEM-5",
+  additionalProperty: [
+    { "@type": "PropertyValue", name: "Suitable For", value: "Bleeding Gums, Sensitive Teeth, Healthy Teeth & Gums, Fresh Breath, Plaque Prevention" },
+    { "@type": "PropertyValue", name: "Medicinal Properties", value: "Antibacterial, Anti-carcinogenic, Antiseptic, Antiviral, Antioxidant, Antimicrobial, Anti-inflammatory, Antimalarial" },
+    { "@type": "PropertyValue", name: "Stick Length", value: "Approximately 9 CM each" },
+    { "@type": "PropertyValue", name: "Pack Contents", value: "5 fresh neem chewing sticks" },
+    { "@type": "PropertyValue", name: "Tree Species", value: "Azadirachta indica (Neem)" },
+  ],
   offers: {
     "@type": "Offer",
     url: "https://datanvala.com/neem-datun",
@@ -221,7 +243,7 @@ export default function NeemDatunPage() {
 
               {/* Quick benefits */}
               <ul className="grid grid-cols-2 gap-3">
-                {["Kills 99% bacteria", "Whitens teeth naturally", "Strengthens gums", "Freshens breath all day", "Zero chemicals", "Eco-friendly"].map((b) => (
+                {["Antibacterial & Antiviral", "Prevents plaque formation", "Whitens teeth naturally", "Strengthens gums", "Freshens breath all day", "Zero chemicals"].map((b) => (
                   <li key={b} className="flex items-center gap-2 text-white/75 text-[13px]">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#d4af37] flex-shrink-0" />
                     {b}
@@ -294,6 +316,59 @@ export default function NeemDatunPage() {
                 <p className="text-white/60 text-sm leading-relaxed">{b.desc}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        {/* Suitable For Section */}
+        <section className="relative z-10 max-w-screen-2xl mx-auto px-6 md:px-10 py-16">
+          <div className="text-center mb-10">
+            <span className="text-[#d4af37] text-[10px] tracking-[0.35em] uppercase font-semibold">— Best Used For —</span>
+            <h2 className="font-display text-3xl md:text-4xl font-semibold text-white tracking-wide mt-3">
+              Neem Datun Suitable For
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto">
+            {[
+              { label: "Bleeding Gums", icon: "🩸" },
+              { label: "Sensitive Teeth", icon: "🦷" },
+              { label: "Plaque Prevention", icon: "🛡️" },
+              { label: "Fresh Breath", icon: "💨" },
+            ].map((item) => (
+              <div key={item.label} className="bg-[#0a190f]/60 border border-[#d4af37]/20 rounded-2xl p-5 text-center hover:border-[#d4af37]/40 transition-colors">
+                <span className="text-3xl block mb-2">{item.icon}</span>
+                <span className="text-white/80 text-sm font-medium">{item.label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Medicinal Properties */}
+        <section className="relative z-10 bg-[#030904]/70 border-t border-[#d4af37]/10 py-14">
+          <div className="max-w-screen-2xl mx-auto px-6 md:px-10">
+            <div className="text-center mb-8">
+              <span className="text-[#d4af37] text-[10px] tracking-[0.35em] uppercase font-semibold">— Science-Backed —</span>
+              <h2 className="font-display text-2xl md:text-3xl font-semibold text-white mt-3">
+                Medicinal Properties of Neem Datun Chewing Stick
+              </h2>
+              <p className="text-white/45 text-sm mt-2 max-w-xl mx-auto">Azadirachta indica is one of the most studied medicinal trees. These are the documented properties that make neem datun far superior to a plastic toothbrush.</p>
+            </div>
+            <div className="flex flex-wrap gap-3 justify-center max-w-3xl mx-auto">
+              {[
+                { prop: "Anti-bacterial", detail: "Kills Streptococcus mutans & oral pathogens" },
+                { prop: "Anti-carcinogenic", detail: "Inhibits growth of carcinogenic bacteria" },
+                { prop: "Antiseptic", detail: "Prevents infection in gum wounds" },
+                { prop: "Anti-viral", detail: "Active against oral viruses" },
+                { prop: "Antioxidant", detail: "Neutralises free radicals in oral tissue" },
+                { prop: "Anti-microbial", detail: "Broad-spectrum microbial control" },
+                { prop: "Anti-inflammatory", detail: "Reduces gum swelling and redness" },
+                { prop: "Antimalarial", detail: "Documented systemic immune support" },
+              ].map((p) => (
+                <div key={p.prop} className="bg-[#0a190f]/60 border border-[#2d663e]/30 rounded-xl px-4 py-3 text-center min-w-[140px]">
+                  <span className="text-[#d4af37] font-semibold text-sm block">{p.prop}</span>
+                  <span className="text-white/40 text-[11px] mt-0.5 block leading-snug">{p.detail}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 

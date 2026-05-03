@@ -3,11 +3,14 @@ import Image from "next/image";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Karanj Datun – Organic Karanj Chew Sticks | Ayurvedic Gum Healer India",
+  title: "Karanj Datun – Organic Karanj Chewing Stick | Ayurvedic Gum Healer India",
   description:
-    "Buy fresh organic Karanj Datun (Pongamia chew sticks) online in India. Best natural toothbrush for gum health, cavity prevention and Ayurvedic oral care. Delivered from Bhavnagar Gujarat.",
+    "Buy fresh organic Karanj Datun – the best Ayurvedic chewing stick for gum health. Suitable for bleeding gums, sensitive teeth, plaque prevention. Anti-inflammatory karanj chewing sticks from Bhavnagar Gujarat.",
   keywords: [
     "karanj datun",
+    "karanj chewing stick",
+    "datun chewing stick",
+    "karanj chewing stick india",
     "organic karanj datun sticks",
     "karanj datun benefits",
     "benefits of karanj datun for gums",
@@ -15,6 +18,7 @@ export const metadata: Metadata = {
     "pongamia chew sticks",
     "ayurvedic toothbrush alternative india",
     "karanj ki datan",
+    "karanj ni datan",
     "karanj datun bhavnagar",
     "herbal datun online",
     "buy herbal datun online",
@@ -22,6 +26,12 @@ export const metadata: Metadata = {
     "prevent cavities ayurvedic way",
     "chemical free oral care india",
     "natural toothbrush india",
+    "bleeding gums datun",
+    "sensitive teeth datun",
+    "plaque prevention karanj",
+    "anti-inflammatory datun india",
+    "babool datun india",
+    "giloy datun india",
   ],
   alternates: { canonical: "https://datanvala.com/karanj-datun" },
   openGraph: {
@@ -41,9 +51,16 @@ const productSchema = {
     "100% natural, freshly cut Karanj datun (Pongamia pinnata chew sticks) from Bhavnagar, Gujarat. A powerful Ayurvedic toothbrush alternative for deep gum healing, anti-inflammation and cavity prevention.",
   brand: { "@type": "Brand", name: "Datanvala" },
   category: "Natural Oral Care",
-  keywords: "karanj datun, organic karanj datun sticks, pongamia chew sticks, ayurvedic oral care, gum health, chemical free",
+  keywords: "karanj datun, karanj chewing stick, datun chewing stick, organic karanj datun sticks, pongamia chew sticks, ayurvedic oral care, gum health, chemical free, anti-inflammatory, plaque prevention, bleeding gums",
   image: "https://datanvala.com/premium_karanj.png",
   sku: "DNV-KARANJ-5",
+  additionalProperty: [
+    { "@type": "PropertyValue", name: "Suitable For", value: "Bleeding Gums, Sensitive Teeth, Healthy Teeth & Gums, Fresh Breath, Plaque Prevention, Gum Disease (Gingivitis)" },
+    { "@type": "PropertyValue", name: "Medicinal Properties", value: "Anti-inflammatory, Antibacterial, Antiseptic, Antioxidant, Analgesic, Antimicrobial" },
+    { "@type": "PropertyValue", name: "Stick Length", value: "Approximately 9 CM each" },
+    { "@type": "PropertyValue", name: "Pack Contents", value: "5 fresh karanj chewing sticks" },
+    { "@type": "PropertyValue", name: "Tree Species", value: "Pongamia pinnata (Karanj)" },
+  ],
   offers: {
     "@type": "Offer",
     url: "https://datanvala.com/karanj-datun",
@@ -226,7 +243,7 @@ export default function KaranjDatunPage() {
               </p>
 
               <ul className="grid grid-cols-2 gap-3">
-                {["Deep gum healing", "Anti-inflammatory", "Prevents cavities", "Reduces bleeding gums", "Root nourishment", "Zero chemicals"].map((b) => (
+                {["Reduces bleeding gums", "Prevents plaque formation", "Anti-inflammatory", "Prevents cavities", "Heals sensitive gums", "Zero chemicals"].map((b) => (
                   <li key={b} className="flex items-center gap-2 text-white/75 text-[13px]">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#d4af37] flex-shrink-0" />
                     {b}
@@ -290,6 +307,31 @@ export default function KaranjDatunPage() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* Suitable For Section */}
+        <section className="relative z-10 max-w-screen-2xl mx-auto px-6 md:px-10 py-16">
+          <div className="text-center mb-10">
+            <span className="text-[#d4af37] text-[10px] tracking-[0.35em] uppercase font-semibold">— Best Used For —</span>
+            <h2 className="font-display text-3xl md:text-4xl font-semibold text-white tracking-wide mt-3">
+              Karanj Datun Suitable For
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 max-w-4xl mx-auto">
+            {[
+              { label: "Bleeding Gums", icon: "🩸" },
+              { label: "Sensitive Teeth", icon: "🦷" },
+              { label: "Plaque Prevention", icon: "🛡️" },
+              { label: "Fresh Breath", icon: "💨" },
+              { label: "Gum Disease", icon: "🌿" },
+              { label: "Healthy Teeth", icon: "✨" },
+            ].map((item) => (
+              <div key={item.label} className="bg-[#0a190f]/60 border border-[#d4af37]/20 rounded-2xl p-4 text-center hover:border-[#d4af37]/40 transition-colors">
+                <span className="text-2xl block mb-2">{item.icon}</span>
+                <span className="text-white/80 text-sm font-medium">{item.label}</span>
+              </div>
+            ))}
           </div>
         </section>
 
