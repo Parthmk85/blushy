@@ -140,7 +140,7 @@ export default function Home() {
       }`}>
         <div className="max-w-screen-2xl mx-auto flex items-center justify-between px-4 md:px-10 py-3">
           <a href="#home" className="flex flex-col -mt-1">
-            <span className="font-display text-white font-bold text-2xl tracking-[0.08em] leading-none">Blushy Datan</span>
+            <span className="font-display text-white font-bold text-2xl tracking-[0.08em] leading-none">Datanvala</span>
             <span className="text-[#d4af37] text-[10px] tracking-[0.15em] font-medium mt-1">Back to Our Roots</span>
           </a>
 
